@@ -1,0 +1,358 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Plus Jakarta Sans", sans-serif;
+}
+
+:root{
+    --Corlilas:#989BBE;
+    --CorAzul:#17043B;
+    --CorBranca:#ffffff;
+    --CorAzulEscuro:#090117;
+}
+
+html{
+    scroll-behavior: smooth;
+}
+
+body{
+    background-color:var(--CorAzulEscuro) ;
+}
+
+.interface{
+    max-width: 1380px;
+    padding: 0 4%;
+    margin: 0 auto;
+}
+
+button{
+    background-color: transparent;
+    border: 2px solid var(--CorBranca);
+    border-radius: 8px;
+    color: var(--CorBranca);
+    cursor: pointer;
+    font-size: 1.1rem;
+    transition: .5s;
+}
+
+button:hover{
+    background-color: var(--Corlilas);
+    color: var(--CorAzul);
+}
+
+h1.titulo-section{
+    font-size: 4rem;
+    color: var(--CorBranca);
+}
+
+h1.titulo-section span{
+    color: var(--Corlilas);
+
+}
+
+/* Estilo do cabeçalho*/
+
+header{
+    background-color:transparent;
+    padding: 16px 0;
+    position: fixed;
+    width: 100%;
+    background-image: linear-gradient(to left, var(--CorAzul) 70%, var(--Corlilas) 30%);
+}
+
+header > .interface{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.hero .img-hero{
+    line-height: 0;
+    width: 100%;
+    max-width: 500px;
+}
+
+
+header .logotipo-cabecalho img{
+    max-width: 200px;
+
+}
+
+header nav.menu-desktop ul{
+    display: flex;
+    align-items: center;
+    list-style: none;
+    gap: 56px;
+
+}
+
+header nav.menu-desktop a{
+    color: var(--CorBranca);
+    text-decoration: none;
+    font-size: 1.1rem;
+    transition: .5s;
+}
+
+header nav.menu-desktop a:hover{
+    color: var(--Corlilas);
+}
+
+header nav.menu-desktop button{
+    width: 144px;
+    height: 48px;
+}
+
+/* Estilo da hero*/
+section.hero{
+    background-image: linear-gradient(to left, var(--CorAzul) 70%, var(--Corlilas) 30%);
+    padding-top: 144px;
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+}
+
+
+.hero > .interface{
+    display: flex;
+    align-items: center;
+    gap: 120px;
+}
+
+.hero .txt-hero h1{
+    font-size: 3rem;
+    color: var(--CorBranca);
+    font-weight: 300;
+}
+
+.hero .txt-hero h1 span{
+    color: var(--Corlilas);
+    display: block;
+    font-weight: 800;
+    font-size: 4rem;
+}
+
+.hero .txt-hero p{
+    color: var(--CorBranca);
+    font-size: 1.2rem;
+    margin: 24px 0;
+}
+
+.hero .txt-hero button{
+    width: 200px;
+    height: 48px;
+}
+
+/* Estilo sobre mim*/
+section.Sobre-mim{
+    padding: 80px 0;
+}
+
+.Sobre-mim > .interface{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 96px;
+}
+ .img-sobre img{
+    width: 100%;
+    max-width: 400px; /* controla o tamanho máximo */
+    height: auto;
+    display: block;
+}
+
+.img-sobre{
+    flex: 1;
+    display: flex;
+    justify-content: center;
+}
+
+.txt-sobre{
+    flex: 1;
+    color: var(--CorBranca);
+    margin: 24px 0;
+    text-align: justify;
+    line-height: 1.6;
+    display: flex;
+    flex-direction: column;
+    gap: 24px; 
+    
+}
+
+.Sobre-mim .btn-redes button, footer .btn-redes button{
+    width: 56px;
+    height: 56px;
+    font-size: 24px;
+    margin-right: 8px;
+}
+/*Estilo habilidades */
+section.habilidades{
+ padding: 80px 0;
+ background-color: var(--CorAzul);
+ 
+}
+
+.lista-habilidades{
+    list-style: none; /* tira as bolinhas */
+    margin-top: 24px;
+}
+
+.lista-habilidades li{
+    color: var(--CorBranca); /* branco */
+    font-size: 1.3rem;
+    margin-bottom: 16px; /* espaço entre os itens */
+}
+/* Estilo de projetos*/
+section.Projetos{
+    padding: 80px 0;
+}
+
+
+.Projetos .interface{
+    text-align: left;
+    display: flex;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+
+.container-cards{
+    display: flex;
+    flex-wrap: wrap;
+    gap: 32px; /* espaço entre os cards */
+    margin-top: 40px;
+    justify-content: flex-start; /* GRUDA NA ESQUERDA */
+}
+.Projetos h1{
+    margin-bottom: 24px;
+}
+
+.card{
+    background-color: #13022b;
+    color: var(--CorBranca);
+    padding: 24px;
+    flex: 1 1 300px; /* aumenta largura mínima */
+    max-width: 350px; /* evita esticar demais */
+    border-radius: 12px;
+    border-left: 5px solid var(--Corlilas);
+    transition: 0.3s;
+}
+
+.card:hover{
+    transform: translateY(-8px);
+    box-shadow: 0 10px 25px rgba(0,0,0,0.3);
+}
+
+.card h3{
+    margin-bottom: 12px;
+}
+
+.card p{
+    line-height: 1.5;
+}
+
+/* Estilo formulario*/
+section.contato{
+    padding: 80px 0;
+    background-color: var(--CorAzul);
+
+}
+
+.contato > .interface{
+    display: flex;
+    justify-content: space-between;
+}
+
+.contato .txt-contato p{
+    color: var(--CorBranca);
+    font-size: 1.2rem;
+    display: flex;
+    align-items: center;
+    gap: 16px;
+    margin: 16px 0;
+}
+.contato form{
+    width: 50%;
+}
+
+.contato form input, .contato form textarea{
+    width: 100%;
+    padding: 16px 10px;
+    background-color: transparent;
+    border: 2px solid var(--Corlilas);
+    outline: none;
+    color: var(--CorBranca);
+    font-size: 1.1rem;
+    border-radius: 8px;
+    margin-bottom: 8px;
+}
+
+.contato form .tel-proj{
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.contato form textarea{
+    resize: none;
+    height: 150px;
+}
+
+.contato form .btn-enviar input{
+    border-color: var(--CorBranca);
+    transition: .5s;
+    cursor: pointer;
+    font-weight: 600;
+    font-size: 1.2rem;
+}
+
+.contato form .btn-enviar input:hover{
+    background-color: var(--Corlilas);
+    color: var(--CorAzul)
+}
+.contato .txt-contato p i{
+    color: var(--Corlilas);
+    font-size: 2rem;
+}
+
+/* Estilo do rodape*/
+.footer{
+    padding: 40px 0;
+}
+
+.footer > .interface{
+    display: flex;
+    justify-content: space-between;
+    color: var(--CorBranca);
+}
+
+.footer .logo-footer img{
+    margin-bottom: 16px;
+    width: 120px; /* controla direto */
+    height: auto;
+    display: block;
+}
+
+.dark-mode{
+    --CorAzulEscuro:#ffffff;
+    --CorBranca:#090117;
+    --CorAzul:#e4e4e4;
+}
+
+.dark-mode .card h3,
+.dark-mode .card p{
+    color: #ffffff;
+}
+
+/*Responsividade */
+/* Estilos para mobile (padrão) */
+.container { width: 100%; }
+
+/* Estilos para telas maiores (tablets/desktop) */
+@media (min-width: 768px) {
+  .container { width: 50%; }
+}
+
+img, video {
+  max-width: 100%;
+  height: auto;
+}

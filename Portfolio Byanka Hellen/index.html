@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portfolio</title>
+    <link rel="stylesheet" href="css/style.css">
+    <script src="Script.js"></script>
+   <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:ital,wght@0,200..800;1,200..800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.1/font/bootstrap-icons.min.css">
+</head>
+<body>
+    
+    <header>
+        
+        <div class="interface">
+            
+            <section class="logotipo-cabecalho">
+                <img src="img/logo.png" alt="Logotipo do site">
+            </section>
+
+            <nav class="menu-desktop">
+                <ul>
+                    <li><a href="#Sobre-mim">Sobre mim</a></li>
+                    <li><a href="#habilidades">Habilidades</a></li>
+                    <li><a href="#Projetos">Projetos</a></li>
+                    <li><a href="#contato"><button>Contato</button></a></li>
+                </ul>
+            </nav>
+            
+        </div>
+   
+    </header>
+
+    <main>
+        <section class="hero" id="hero">
+            <div class="interface">
+                <div class="img-hero">
+                    <img src="img/IMG-20250818-WA0047-removebg-preview.png" alt="Minha foto">
+                </div>
+                <div class="txt-hero">
+                    <h1>Portfolio! <span>Byanka Hellen</span></h1>
+                    <p>Estudante de desenvolvimento de sistemas | Futura Militar</p>
+                    <button onclick="toggleDarkMode()">Modo Claro</button>
+
+                </div>
+            
+            </div>
+
+        </section>
+
+        <section class="Sobre-mim" id="Sobre-mim">
+            <div class="interface">
+                <div class="txt-sobre">
+                    <h1 class="titulo-section">Sobre <span>mim</span></h1>
+                    <p> 
+        Sou estudante e tenho como objetivo seguir a carreira militar. 
+        Estou em constante evolução, buscando desenvolver disciplina, organização e foco nos estudos.
+                    </p>
+                    <p>
+        Atualmente, também estou aprendendo programação e desenvolvendo minhas habilidades na área de tecnologia,
+        com interesse em crescer profissionalmente e ampliar minhas oportunidades no futuro.
+                    </p>
+                    <div class="btn-redes">
+                        <a href="https://github.com/byankahellenv-droid"><button><i class="bi bi-github"></i></button></a>
+                         <a href="https://www.linkedin.com/in/byanka-hellen-3603b8307/"><button><i class="bi bi-linkedin"></i></button></a>
+                    </div>
+                </div>
+                <div class="img-sobre">
+                    <img src="img/Minha foto em desenho.png" alt="Minha imagem desenho">
+                </div>
+            </div>
+        </section>
+
+        <section class="habilidades" id="habilidades">
+            <div class="interface">
+                <h1 class="titulo-section">Minhas <span>habilidades</span></h1>
+                <ul class="lista-habilidades">
+                    <li>Organização e disciplina nos estudos</li>
+                    <li>Interpretação de texto</li>
+                    <li>HTML basico</li>
+                    <li>CSS basico</li>
+                    <li>Aprendizado continuo</li>
+                </ul>
+            </div>
+        </section>
+
+       <section class="Projetos" id="Projetos">
+    <div class="interface">
+        <h1 class="titulo-section">Meus <span>Projetos</span></h1>
+
+        <div class="container-cards">
+            <article class="card">
+                <h3>Portfolio Pessoal</h3>
+                <p>Primeiro projeto utilizando HTML, CSS e JavaScript.</p>
+            </article>
+
+            <article class="card">
+                <h3>Projeto Portalk</h3>
+                <p>Site para ajudar estudantes com português e inglês.</p>
+            </article>
+
+            <article class="card">
+                <h3>Site de Empregos Femininos</h3>
+                <p>Protótipo focado em oportunidades para mulheres.</p>
+            </article>
+        </div>
+
+    </div>
+</section>
+       <section class="contato" id="contato">
+    <div class="interface">
+
+        <div class="txt-contato">
+            <h1 class="titulo-section">Entre em <span>contato</span></h1>
+            <p><i class="bi bi-envelope-at"></i> byankahellenv@gmail.com</p>
+            <p><i class="bi bi-whatsapp"></i> (81) 99999-9999</p>
+        </div>
+
+        <form action="#">
+            <input type="text" id="nome" placeholder="Seu nome completo">
+            <input type="email" id="email" placeholder="Seu email">
+
+            <div class="tel-proj">
+                <input type="tel" id="telefone" placeholder="Telefone">
+                <input type="text" id="projeto" placeholder="O que você quer criar?">
+            </div>
+
+            <textarea id="mensagem" placeholder="Fale mais sobre a sua ideia"></textarea>
+
+            <div class="btn-enviar">
+                <input type="submit" value="Enviar">
+            </div>
+        </form>
+
+    </div>
+</section>
+    </main>
+    
+    <footer class="footer">
+        <div class="interface">
+            <div class="logo-footer">
+                <img src="img/logo footer.png" alt="logo do footer">
+                <p> CNPJ: 00.000.000/0000-00</p>
+                <p>Todos os direitos reservados</p>
+            </div>
+            
+            <div class="btn-redes">
+                <a href="https://github.com/byankahellenv-droid"><button><i class="bi bi-github"></i></button></a>
+                <a href="https://www.linkedin.com/in/byanka-hellen-3603b8307/"><button><i class="bi bi-linkedin"></i></button></a>
+            </div>
+        
+        </div>
+    </footer>
+
+
+</body>
+</html>
